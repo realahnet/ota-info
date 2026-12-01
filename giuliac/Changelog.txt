@@ -1,33 +1,23 @@
 Rom:
-- Fix a possible Wallpaper Dim crash
-- Fix a possible settings crash
-- Merge November security patches
-- Vanilla: app updates
-- Use Canvas for editing images opposed to old Gallery2 editor
-- Enable ambient aod support (no remaining bugs)
-- Use m3e fonts on keyguard
-- Qcom 10bit HEIC support
-- Display settings: add color temperature and saturation sliders
-- Fix smartspace unified layout when a notification appears
-- Launcher: fix widget padding
-- Settings: fixup preference order under sound page
-- Bugfix: fix the expanded volume panel after November ASB
-- Bugfix: fix fingerprint dim application to correctly match brightness
+- Memory allocator contention reduction
+- Memory allocator performance improvement
+- Vanilla: update Dialer to material design 3 UI
+- Show udfps dimming for more doze states
+- Selectively enable more blurred surfaces
+- Launcher: Implement a staggered workspace reveal animation when unlocking
+- Bring in and improve more lockscreen/AOD clocks as part of a clock plugin
+- Add an ability to change the volume steps of Ring and Notification
+- Correctly reflect new volume steps in panel and settings
+- Fix a system crash when changing volume steps
+- Fix incorrect volume level after changing steps
 
 Device:
-- Tune Haptics:
-    - Remove all profiles except Stock (default, soft)
-    - Refine haptics in stock default and soft profiles 
-- Switch to threaded vulkan renderer
-- Kernel: fix two possible crashes
-- Improve fingerprint performance and fix a few bugs
-- Switch to open source audio:
-    - Fully functional OPREC for mic processing
-    - Uses stock configs now
-    - Has speaker protection fully implemented
-- Open source charger hal
-- Open source OplusSensors hal
-- Fix fingerprint color mode differing
-- Improve perceived brightness with lockscreen fingerprint usage
-- Fix touchpanel showing up as a game controller
-- Fix fingerprint not responding in 3rd party apps sometimes
+- Fix a crash with UW lens in Oplus camera.
+- Restore touchDaemon
+- Fix ringers, timers, and alarms not playing if bt audio connected
+- Kernel: Merge Linux Kernel 6.1.192, patch a Qualcomm CVE, update PSI to upstream rtpoll
+- Increase AOD brightness on both levels
+- Kernel: Fix panic with usb gadgets
+- Fingerprint: make enrollment more robust with the same retry fix we use on authentication
+- Kernel: many changes for significantly improved power efficiency and performance
+- Improve AOD brightness levels
